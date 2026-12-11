@@ -1,7 +1,6 @@
 # ZUG '84 // Luxury Synth Chess
 
 > **Miami '84 synthwave luxury meets Gen-Z hyper-editorial chess.**  
-> Crafted by **[P S NIKHIL PRAHAKARAN](https://github.com/psnikhil7)**
 
 ---
 

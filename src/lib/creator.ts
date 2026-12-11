@@ -1,5 +1,5 @@
 export const CREATOR_INFO = {
-  name: 'P S NIKHIL PRAHAKARAN',
+  name: 'P S NIKHIL PRABHAKARAN',
   handle: 'psnikhil7',
   githubUrl: 'https://github.com/psnikhil7',
   repoUrl: 'https://github.com/psnikhil7/zug-chess',

@@ -23,7 +23,7 @@ function createSeedData(): DatabaseSchema {
       id: 'usr_founder_nikhil',
       username: 'psnikhil7',
       email: 'nikhilprabhakaran2005@gmail.com',
-      displayName: 'P S NIKHIL PRAHAKARAN',
+      displayName: 'P S NIKHIL PRABHAKARAN',
       passwordHash: rivalPass.hash,
       salt: rivalPass.salt,
       elo: 2040,

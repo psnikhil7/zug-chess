@@ -1,0 +1,43 @@
+{
+  "name": "zug-chess",
+  "version": "1.0.0",
+  "description": "ZUG '84 — Luxury '80s synthwave meets Gen-Z editorial chess suite with multi-user auth, Web Worker AI, and tactical puzzles.",
+  "author": "P S NIKHIL PRAHAKARAN <https://github.com/psnikhil7>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/psnikhil7/zug-chess.git"
+  },
+  "homepage": "https://github.com/psnikhil7/zug-chess#readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "vite",
+    "dev:server": "tsx watch server/index.ts",
+    "build": "vite build",
+    "start": "tsx server/index.ts",
+    "test": "tsx --test tests/chess-and-auth.test.ts"
+  },
+  "dependencies": {
+    "chess.js": "^1.0.0-beta.8",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/cookie-parser": "^1.4.8",
+    "@types/express": "^5.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}
